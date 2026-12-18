@@ -3,34 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trento Solutions — Automatización Financiera y Contable</title>
-  <meta name="description" content="Automatizamos conciliaciones, cierre de mes, integración ERP y reportes financieros para empresas medianas." />
-  <meta name="theme-color" content="#ffffff" />
-  <meta property="og:title" content="Trento Solutions — Automatización Financiera y Contable" />
-  <meta property="og:description" content="Tu contabilidad, en piloto automático. Automatización financiera y contable para empresas medianas." />
+  <title>Trento Solutions — Contabilidad, Finanzas, Fiscal y Auditoría Interna</title>
+  <meta name="description" content="Revisamos a fondo tu contabilidad, finanzas y área fiscal, te decimos qué está fallando y lo resolvemos contigo." />
+  <meta name="theme-color" content="#111111" />
+  <meta property="og:title" content="Trento Solutions — Tus números, en orden y a tu favor." />
+  <meta property="og:description" content="Contabilidad · Finanzas · Fiscal · Auditoría Interna. Revisamos a fondo tu operación, priorizamos hallazgos y lo resolvemos contigo." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
   <script type="module" src="/src/main.js"></script>
 </head>
 <body>
+  <!-- ================= HEADER ================= -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#top" class="brand" aria-label="Trento Solutions">
-        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M16 5.5 25 10.75v10.5L16 26.5 7 21.25v-10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" opacity="0.4"/>
-          <path d="M11.5 13h9M16 13v8.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
-        </svg>
-        <span>Trento</span>
-      </a>
+      <a href="#top" class="brand" aria-label="Trento Solutions">Trento Solutions</a>
 
       <nav class="nav__links" id="navLinks" aria-label="Navegación principal" data-i18n-aria="aria.nav">
+        <a href="#enfoque" data-i18n="nav.approach">Enfoque</a>
         <a href="#servicios" data-i18n="nav.services">Servicios</a>
-        <a href="#proceso" data-i18n="nav.process">Proceso</a>
+        <a href="#proceso" data-i18n="nav.process">Cómo trabajamos</a>
         <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
 
-      <div class="nav__actions">
+      <div class="nav__right">
+        <span class="nav__disciplines" data-i18n="disciplines">Contabilidad · Finanzas · Fiscal · Auditoría Interna</span>
         <div class="lang" role="group" aria-label="Idioma / Language">
           <button type="button" data-lang="es" aria-pressed="true">ES</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -46,174 +46,493 @@
   <main id="top">
     <!-- ================= HERO ================= -->
     <section class="hero">
-      <div class="container hero__inner">
-        <p class="eyebrow hero-in" style="--d: 0ms">Trento Solutions</p>
-        <h1 class="hero__title hero-in" style="--d: 80ms" data-i18n="hero.title">
-          Tu contabilidad,<br /><span class="muted">en piloto automático.</span>
+      <div class="container hero__grid">
+        <h1 class="hero__title hero-in" style="--d: 0ms" data-i18n="hero.title">
+          Tus números, en orden<br />y a tu favor.
         </h1>
-        <p class="hero__lead hero-in" style="--d: 160ms" data-i18n="hero.lead">
-          Automatizamos conciliaciones, cierre de mes y reportes financieros para empresas medianas.
+        <p class="hero__lead hero-in" style="--d: 100ms" data-i18n="hero.lead">
+          Revisamos a fondo tu contabilidad, finanzas y área fiscal, te decimos qué está fallando y lo resolvemos contigo.
         </p>
-        <div class="hero__actions hero-in" style="--d: 240ms">
-          <a href="#contacto" class="btn btn--primary" data-i18n="hero.cta1">Hablemos</a>
-          <a href="#servicios" class="link-arrow">
-            <span data-i18n="hero.cta2">Ver qué automatizamos</span>
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
-          </a>
+      </div>
+    </section>
+
+    <!-- ================= 3-STEP COLOR BAND ================= -->
+    <section class="pillars-band" aria-label="Nuestro método en tres pasos" data-i18n-aria="aria.pillars">
+      <ol class="pillars-band__grid">
+        <li class="pillar-block pillar-block--slate hero-in" style="--d: 160ms">
+          <div class="pillar-block__top">
+            <span class="pillar-block__num">1</span>
+            <span class="pillar-block__arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="pillar-block__kicker" data-i18n="p1.kicker">REVISAMOS</p>
+          <h2 class="pillar-block__title" data-i18n="p1.title">Auditoría diagnóstica</h2>
+          <p class="pillar-block__desc" data-i18n="p1.desc">
+            Analizamos tus estados financieros, registros contables, controles y obligaciones fiscales.
+          </p>
+        </li>
+
+        <li class="pillar-block pillar-block--light hero-in" style="--d: 220ms">
+          <div class="pillar-block__top">
+            <span class="pillar-block__num">2</span>
+            <span class="pillar-block__arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="pillar-block__kicker" data-i18n="p2.kicker">PRIORIZAMOS</p>
+          <h2 class="pillar-block__title" data-i18n="p2.title">Áreas de oportunidad</h2>
+          <p class="pillar-block__desc" data-i18n="p2.desc">
+            Te mostramos qué hallazgos pesan más en dinero y en urgencia.
+          </p>
+        </li>
+
+        <li class="pillar-block pillar-block--cobalt hero-in" style="--d: 280ms">
+          <div class="pillar-block__top">
+            <span class="pillar-block__num">3</span>
+          </div>
+          <p class="pillar-block__kicker" data-i18n="p3.kicker">RESOLVEMOS</p>
+          <h2 class="pillar-block__title" data-i18n="p3.title">Soluciones especializadas</h2>
+          <p class="pillar-block__desc" data-i18n="p3.desc">
+            Diseñamos la solución contable, financiera o fiscal y la implementamos contigo.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= COMPARISON / APPROACH ================= -->
+    <section class="section section--white" id="enfoque">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2" data-i18n="cp.title">No te entregamos un<br />informe para el cajón.</h2>
+          <p class="section-head__lead" data-i18n="cp.lead">
+            Una auditoría debería servirte para decidir: vamos a la causa y a la solución.
+          </p>
         </div>
 
-        <div class="stage-wrap hero-in" style="--d: 340ms">
-          <div class="stage" data-parallax aria-label="Resumen de automatización financiera" data-i18n-aria="aria.stage">
-          <div class="panel">
-            <div class="panel__bar">
-              <span class="panel__label" data-i18n="panel.label">Operación financiera</span>
-              <span class="status">
-                <i aria-hidden="true"></i>
-                <span data-i18n="panel.status">Automatizado</span>
-              </span>
+        <div class="compare reveal" style="--d: 80ms">
+          <div class="compare__header" role="row">
+            <span class="micro-label" data-i18n="cp.col1">AUDITORÍA TRADICIONAL</span>
+            <span class="micro-label micro-label--cobalt" data-i18n="cp.col2">CON TRENTO</span>
+          </div>
+
+          <div class="compare__row">
+            <div class="compare__old">
+              <span class="mobile-col-label" data-i18n="cp.col1">AUDITORÍA TRADICIONAL</span>
+              <span data-i18n="cp.r1.old">Dictamina si cumple o no cumple</span>
+            </div>
+            <div class="compare__new">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="cp.col2">CON TRENTO</span>
+              <span data-i18n="cp.r1.new">Te explicamos por qué pasa y cuánto te cuesta</span>
+            </div>
+          </div>
+
+          <div class="compare__row">
+            <div class="compare__old">
+              <span class="mobile-col-label" data-i18n="cp.col1">AUDITORÍA TRADICIONAL</span>
+              <span data-i18n="cp.r2.old">Revisa contra la norma</span>
+            </div>
+            <div class="compare__new">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="cp.col2">CON TRENTO</span>
+              <span data-i18n="cp.r2.new">Revisamos pensando en tu margen, tu caja y tu riesgo fiscal</span>
+            </div>
+          </div>
+
+          <div class="compare__row">
+            <div class="compare__old">
+              <span class="mobile-col-label" data-i18n="cp.col1">AUDITORÍA TRADICIONAL</span>
+              <span data-i18n="cp.r3.old">Entrega un informe extenso</span>
+            </div>
+            <div class="compare__new">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="cp.col2">CON TRENTO</span>
+              <span data-i18n="cp.r3.new">Te entregamos un mapa de hallazgos priorizado</span>
+            </div>
+          </div>
+
+          <div class="compare__row">
+            <div class="compare__old">
+              <span class="mobile-col-label" data-i18n="cp.col1">AUDITORÍA TRADICIONAL</span>
+              <span data-i18n="cp.r4.old">Señala el problema y se va</span>
+            </div>
+            <div class="compare__new">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="cp.col2">CON TRENTO</span>
+              <span data-i18n="cp.r4.new">Diseñamos la solución y la implementamos contigo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FIVE SERVICES ================= -->
+    <section class="section section--tinted" id="servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2" data-i18n="sv.title">Cinco servicios que<br />nacen de lo que<br />encontramos.</h2>
+          <p class="section-head__lead" data-i18n="sv.lead">
+            No te vendemos un catálogo. Cada servicio responde a un hallazgo concreto en tus números.
+          </p>
+        </div>
+
+        <div class="services">
+          <div class="services__header reveal">
+            <span class="micro-label" data-i18n="sv.h1">SERVICIO</span>
+            <span class="micro-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+            <span class="micro-label micro-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+            <span class="micro-label" data-i18n="sv.h4">LO QUE GANAS</span>
+          </div>
+
+          <!-- 01 -->
+          <article class="service-row reveal">
+            <div class="service-row__name">
+              <span class="service-row__num">01</span>
+              <h3 data-i18n="sv.1.t">Auditoría Interna Diagnóstica</h3>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+              <ul class="dash-list" data-i18n="sv.1.rev">
+                <li>Razonabilidad de tus estados financieros</li>
+                <li>Controles internos contables y financieros</li>
+                <li>Fugas de margen en costos, gastos y descuentos</li>
+                <li>Partidas sin soporte o diferencias sin explicar</li>
+              </ul>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+              <ul class="dash-list dash-list--strong" data-i18n="sv.1.imp">
+                <li>Mapa de hallazgos por impacto y urgencia</li>
+                <li>Matriz de riesgos y controles clave</li>
+                <li>Hoja de ruta de mejora por etapas</li>
+              </ul>
+            </div>
+            <div class="service-row__gain">
+              <span class="mobile-col-label" data-i18n="sv.h4">LO QUE GANAS</span>
+              <p data-i18n="sv.1.gain">Sabes dónde actuar primero</p>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="service-row reveal">
+            <div class="service-row__name">
+              <span class="service-row__num">02</span>
+              <h3 data-i18n="sv.2.t">Contabilidad y Control de Gestión</h3>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+              <ul class="dash-list" data-i18n="sv.2.rev">
+                <li>Cierres tardíos o poco confiables</li>
+                <li>Cuentas sin conciliar</li>
+                <li>Criterios contables inconsistentes</li>
+                <li>Reportes que no sirven para decidir</li>
+              </ul>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+              <ul class="dash-list dash-list--strong" data-i18n="sv.2.imp">
+                <li>Orden contable y calendario de cierre</li>
+                <li>Conciliaciones periódicas</li>
+                <li>Políticas contables documentadas</li>
+                <li>Reporte gerencial mensual</li>
+              </ul>
+            </div>
+            <div class="service-row__gain">
+              <span class="mobile-col-label" data-i18n="sv.h4">LO QUE GANAS</span>
+              <p data-i18n="sv.2.gain">Cifras confiables y a tiempo</p>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="service-row reveal">
+            <div class="service-row__name">
+              <span class="service-row__num">03</span>
+              <h3 data-i18n="sv.3.t">Finanzas Corporativas y Tesorería</h3>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+              <ul class="dash-list" data-i18n="sv.3.rev">
+                <li>Falta de liquidez aunque haya ventas</li>
+                <li>Dinero detenido en cartera e inventario</li>
+                <li>Presupuestos sin seguimiento</li>
+                <li>Líneas o proyectos sin rentabilidad clara</li>
+              </ul>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+              <ul class="dash-list dash-list--strong" data-i18n="sv.3.imp">
+                <li>Flujo de efectivo proyectado</li>
+                <li>Gestión de capital de trabajo</li>
+                <li>Presupuesto y control presupuestal</li>
+                <li>Rentabilidad por línea o proyecto</li>
+                <li>Tablero de indicadores (KPI)</li>
+              </ul>
+            </div>
+            <div class="service-row__gain">
+              <span class="mobile-col-label" data-i18n="sv.h4">LO QUE GANAS</span>
+              <p data-i18n="sv.3.gain">Más liquidez y decisiones con datos</p>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="service-row reveal">
+            <div class="service-row__name">
+              <span class="service-row__num">04</span>
+              <h3 data-i18n="sv.4.t">Área Fiscal y Prevención de Riesgos</h3>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+              <ul class="dash-list" data-i18n="sv.4.rev">
+                <li>Brechas de cumplimiento</li>
+                <li>Contingencias fiscales latentes</li>
+                <li>Soporte documental incompleto</li>
+                <li>Carga fiscal no optimizada</li>
+              </ul>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+              <ul class="dash-list dash-list--strong" data-i18n="sv.4.imp">
+                <li>Revisión preventiva de cumplimiento</li>
+                <li>Plan para atender contingencias</li>
+                <li>Planeación fiscal lícita</li>
+                <li>Orden y resguardo documental</li>
+              </ul>
+            </div>
+            <div class="service-row__gain">
+              <span class="mobile-col-label" data-i18n="sv.h4">LO QUE GANAS</span>
+              <p data-i18n="sv.4.gain">Menos riesgo de multas y sorpresas</p>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="service-row reveal">
+            <div class="service-row__name">
+              <span class="service-row__num">05</span>
+              <h3 data-i18n="sv.5.t">Implementación de Soluciones</h3>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label" data-i18n="sv.h2">LO QUE REVISAMOS</span>
+              <ul class="dash-list" data-i18n="sv.5.rev">
+                <li>Cierres y reportes armados a mano</li>
+                <li>Sin manuales ni políticas contables</li>
+                <li>La información financiera depende de una sola persona</li>
+              </ul>
+            </div>
+            <div class="service-row__col">
+              <span class="mobile-col-label mobile-col-label--cobalt" data-i18n="sv.h3">LO QUE IMPLEMENTAMOS</span>
+              <ul class="dash-list dash-list--strong" data-i18n="sv.5.imp">
+                <li>Rediseño del cierre, cuentas por cobrar, por pagar y tesorería</li>
+                <li>Manuales y políticas contables</li>
+                <li>Automatización de conciliaciones y reportes</li>
+                <li>Acompañamiento ejecutivo post-auditoría</li>
+              </ul>
+            </div>
+            <div class="service-row__gain">
+              <span class="mobile-col-label" data-i18n="sv.h4">LO QUE GANAS</span>
+              <p data-i18n="sv.5.gain">Un área financiera que funciona sola</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW WE WORK ================= -->
+    <section class="section section--white" id="proceso">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2" data-i18n="hw.title">Cómo trabajamos<br />contigo.</h2>
+          <p class="section-head__lead" data-i18n="hw.lead">
+            Empezamos con algo acotado, crecemos solo si hay impacto y nos quedamos hasta que tu equipo puede solo.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <!-- Step 1 -->
+          <article class="process-col reveal" style="--d: 0ms">
+            <div class="process-col__body">
+              <span class="process-col__num process-col__num--muted">1</span>
+              <h3 data-i18n="hw.1.t">Empezamos acotado</h3>
+              <p data-i18n="hw.1.d">
+                Una auditoría con alcance y plazo definidos desde el inicio. Nada de revisiones eternas: terminamos con tus hallazgos ordenados por <strong>impacto financiero y urgencia.</strong>
+              </p>
             </div>
 
-            <ul class="flow" id="heroFlow">
-              <li class="flow__item is-active">
-                <span class="flow__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M4 12h16M13 6l6 6-6 6"/></svg>
-                </span>
-                <div class="flow__text">
-                  <strong data-i18n="panel.r1.t">Bancos y CFDI</strong>
-                  <span data-i18n="panel.r1.d">Conciliados automáticamente contra órdenes y facturas</span>
+            <div class="diagram-box" aria-label="Mapa de hallazgos por impacto financiero y urgencia" data-i18n-aria="aria.matrix">
+              <p class="diagram-box__title" data-i18n="hw.1.box">ENTREGABLE: MAPA DE HALLAZGOS</p>
+              <div class="matrix-wrap">
+                <span class="matrix-y" data-i18n="hw.1.y">Impacto en $ →</span>
+                <div class="matrix">
+                  <div class="matrix__cell">
+                    <span class="matrix__label" data-i18n="hw.1.q1">Planear</span>
+                    <i class="dot dot--sm dot--muted" style="left: 26%; top: 56%"></i>
+                    <i class="dot dot--md dot--muted" style="left: 62%; top: 38%"></i>
+                  </div>
+                  <div class="matrix__cell matrix__cell--urgent">
+                    <span class="matrix__label matrix__label--urgent" data-i18n="hw.1.q2">Atender ya</span>
+                    <i class="dot dot--md dot--cobalt" style="left: 24%; top: 68%"></i>
+                    <i class="dot dot--lg dot--cobalt" style="left: 58%; top: 54%"></i>
+                    <i class="dot dot--md dot--cobalt" style="left: 78%; top: 38%"></i>
+                  </div>
+                  <div class="matrix__cell">
+                    <span class="matrix__label" data-i18n="hw.1.q3">Vigilar</span>
+                    <i class="dot dot--sm dot--faint" style="left: 44%; top: 44%"></i>
+                  </div>
+                  <div class="matrix__cell">
+                    <span class="matrix__label" data-i18n="hw.1.q4">Resolver</span>
+                    <i class="dot dot--md dot--dark" style="left: 34%; top: 44%"></i>
+                    <i class="dot dot--sm dot--cobalt" style="left: 68%; top: 58%"></i>
+                  </div>
                 </div>
-                <span class="flow__badge" data-i18n="panel.r1.s">Listo</span>
-              </li>
+                <span class="matrix-x" data-i18n="hw.1.x">Urgencia →</span>
+              </div>
+            </div>
+          </article>
 
-              <li class="flow__item">
-                <span class="flow__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
-                </span>
-                <div class="flow__text">
-                  <strong data-i18n="panel.r2.t">Pólizas en ERP</strong>
-                  <span data-i18n="panel.r2.d">Generadas en Odoo o SAP sin captura manual</span>
-                </div>
-                <span class="flow__badge" data-i18n="panel.r2.s">Conectado</span>
-              </li>
+          <!-- Step 2 -->
+          <article class="process-col reveal" style="--d: 90ms">
+            <div class="process-col__body">
+              <span class="process-col__num process-col__num--dark">2</span>
+              <h3 data-i18n="hw.2.t">Proponemos por impacto</h3>
+              <p data-i18n="hw.2.d">
+                Solo te proponemos lo que el diagnóstico justifica, y cada servicio va ligado a un beneficio que puedes medir.
+              </p>
+            </div>
 
-              <li class="flow__item">
-                <span class="flow__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg>
-                </span>
-                <div class="flow__text">
-                  <strong data-i18n="panel.r3.t">Cierre y tableros</strong>
-                  <span data-i18n="panel.r3.d">Excepciones claras y reportes ejecutivos al día</span>
+            <div class="diagram-box">
+              <p class="diagram-box__title" data-i18n="hw.2.box">LO QUE BUSCAMOS MOVER</p>
+              <dl class="metrics">
+                <div class="metrics__row">
+                  <dt data-i18n="hw.2.m1.k">↓ Riesgo</dt>
+                  <dd>
+                    <strong data-i18n="hw.2.m1.t">Menos multas</strong>
+                    <span data-i18n="hw.2.m1.d">Contingencias atendidas a tiempo</span>
+                  </dd>
                 </div>
-                <span class="flow__badge" data-i18n="panel.r3.s">Al día</span>
-              </li>
-            </ul>
+                <div class="metrics__row">
+                  <dt data-i18n="hw.2.m2.k">↑ Caja</dt>
+                  <dd>
+                    <strong data-i18n="hw.2.m2.t">Más liquidez</strong>
+                    <span data-i18n="hw.2.m2.d">Capital de trabajo optimizado</span>
+                  </dd>
+                </div>
+                <div class="metrics__row">
+                  <dt data-i18n="hw.2.m3.k">Visibilidad</dt>
+                  <dd>
+                    <strong data-i18n="hw.2.m3.t">Mejores decisiones</strong>
+                    <span data-i18n="hw.2.m3.d">Información confiable y oportuna</span>
+                  </dd>
+                </div>
+                <div class="metrics__row">
+                  <dt data-i18n="hw.2.m4.k">Eficiencia</dt>
+                  <dd>
+                    <strong data-i18n="hw.2.m4.t">Cierres más ágiles</strong>
+                    <span data-i18n="hw.2.m4.d">Menos retrabajo y costos ocultos</span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="process-col reveal" style="--d: 180ms">
+            <div class="process-col__body">
+              <span class="process-col__num process-col__num--cobalt">3</span>
+              <h3 data-i18n="hw.3.t">Lo hacemos juntos</h3>
+              <p data-i18n="hw.3.d">
+                Trabajamos por etapas, con métricas de avance acordadas, y le dejamos a tu equipo lo necesario para sostener la mejora.
+              </p>
+            </div>
+
+            <div class="diagram-box">
+              <p class="diagram-box__title" data-i18n="hw.3.box">PLAN POR ETAPAS</p>
+              <div class="stages">
+                <div class="stage-row">
+                  <span class="stage-row__label" data-i18n="hw.3.e1">Etapa 1</span>
+                  <div class="stage-row__track">
+                    <span class="stage-bar stage-bar--1" data-i18n="hw.3.b1">Ordenar</span>
+                  </div>
+                </div>
+                <div class="stage-row">
+                  <span class="stage-row__label" data-i18n="hw.3.e2">Etapa 2</span>
+                  <div class="stage-row__track">
+                    <span class="stage-bar stage-bar--2" data-i18n="hw.3.b2">Mejorar</span>
+                  </div>
+                </div>
+                <div class="stage-row">
+                  <span class="stage-row__label" data-i18n="hw.3.e3">Etapa 3</span>
+                  <div class="stage-row__track">
+                    <span class="stage-bar stage-bar--3" data-i18n="hw.3.b3">Transferir</span>
+                  </div>
+                </div>
+              </div>
+              <p class="stages-foot" data-i18n="hw.3.foot">
+                <strong>Nosotros</strong> guiamos <span aria-hidden="true">→</span> <strong>Tu equipo</strong> opera
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="statement-bar reveal">
+          <p data-i18n="hw.banner">Cada hallazgo sale con responsable, plazo y métrica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLOSING CTA (COBALT BAND) ================= -->
+    <section class="cta-band" id="contacto">
+      <div class="container cta-band__grid">
+        <div class="cta-band__left reveal">
+          <h2 class="h2 h2--light" data-i18n="ct.title">Platiquemos de tus<br />números.</h2>
+          <p class="cta-band__lead" data-i18n="ct.lead">
+            Empezamos con un diagnóstico acotado. En la primera etapa sabrás dónde está tu mayor riesgo, tu mayor fuga y tu mayor oportunidad.
+          </p>
+        </div>
+
+        <div class="cta-band__right reveal" style="--d: 100ms">
+          <p class="cta-band__kicker" data-i18n="ct.kicker">LO QUE TE LLEVAS EN LA PRIMERA ETAPA</p>
+          <ol class="deliverables">
+            <li>
+              <span class="deliverables__num">1</span>
+              <div>
+                <strong data-i18n="ct.d1.t">Mapa de hallazgos priorizado</strong>
+                <span data-i18n="ct.d1.d">Contables, financieros y fiscales</span>
+              </div>
+            </li>
+            <li>
+              <span class="deliverables__num">2</span>
+              <div>
+                <strong data-i18n="ct.d2.t">Impacto estimado de cada hallazgo</strong>
+                <span data-i18n="ct.d2.d">En riesgo, liquidez, visibilidad o eficiencia</span>
+              </div>
+            </li>
+            <li>
+              <span class="deliverables__num">3</span>
+              <div>
+                <strong data-i18n="ct.d3.t">Hoja de ruta de soluciones</strong>
+                <span data-i18n="ct.d3.d">Por etapas, con responsables y métricas</span>
+              </div>
+            </li>
+          </ol>
+
+          <a class="cta-btn" href="mailto:contacto@trentosolutions.com?subject=Diagn%C3%B3stico%20acotado%20%E2%80%94%20Trento%20Solutions">
+            <span data-i18n="ct.btn">Agenda una primera conversación</span>
+            <span class="cta-btn__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <div class="cta-email">
+            <a href="mailto:contacto@trentosolutions.com" class="cta-email__link">contacto@trentosolutions.com</a>
+            <button type="button" class="cta-email__copy" id="copyEmail" data-email="contacto@trentosolutions.com" data-i18n="ct.copy">Copiar correo</button>
           </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SERVICES ================= -->
-    <section class="section" id="servicios">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow" data-i18n="sv.kicker">Servicios</p>
-          <h2 class="h2" data-i18n="sv.title">Menos captura.<br /><span class="muted">Más claridad.</span></h2>
-        </div>
-
-        <div class="bento">
-          <article class="tile reveal" style="--d: 0ms">
-            <span class="tile__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M13.5 6l-3 12"/></svg>
-            </span>
-            <h3 data-i18n="sv.c1.t">Python y RPA</h3>
-            <p data-i18n="sv.c1.d">Conciliamos bancos, CFDI y facturas automáticamente para eliminar la captura manual.</p>
-          </article>
-
-          <article class="tile reveal" style="--d: 80ms">
-            <span class="tile__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
-            </span>
-            <h3 data-i18n="sv.c2.t">Integración ERP</h3>
-            <p data-i18n="sv.c2.d">Conectamos Odoo o SAP con bancos y sistemas externos en un solo flujo trazable.</p>
-          </article>
-
-          <article class="tile reveal" style="--d: 160ms">
-            <span class="tile__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M5 19v-6M10 19V8M15 19v-8M20 19V5"/></svg>
-            </span>
-            <h3 data-i18n="sv.c3.t">Tableros ejecutivos</h3>
-            <p data-i18n="sv.c3.d">Liquidez, gastos y márgenes actualizados en tiempo real, sin esperar al cierre.</p>
-          </article>
-
-          <article class="tile reveal" style="--d: 240ms">
-            <span class="tile__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M9 11.5 11.5 14 17 8.5"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg>
-            </span>
-            <h3 data-i18n="sv.c4.t">Cierre contable</h3>
-            <p data-i18n="sv.c4.d">Aprobaciones y controles automáticos para cerrar más rápido y con menos errores.</p>
-          </article>
-        </div>
-
-        <p class="section__note reveal" data-i18n="sv.note">
-          También acompañamos en FP&amp;A, flujo de efectivo y controllership.
-        </p>
-      </div>
-    </section>
-
-    <!-- ================= PROCESS (APPLE DARK BAND) ================= -->
-    <section class="section section--dark" id="proceso">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow eyebrow--accent" data-i18n="pr.kicker">Proceso</p>
-          <h2 class="h2" data-i18n="pr.title">Del caos al control,<br /><span class="muted">en tres pasos.</span></h2>
-        </div>
-
-        <ol class="steps" id="processSteps">
-          <li class="step reveal" style="--d: 0ms">
-            <span class="step__num">01</span>
-            <h3 data-i18n="pr.s1.t">Diagnóstico</h3>
-            <p data-i18n="pr.s1.d">Mapeamos tus procesos actuales y ubicamos dónde se pierde más tiempo.</p>
-          </li>
-
-          <li class="step reveal" style="--d: 100ms">
-            <span class="step__num">02</span>
-            <h3 data-i18n="pr.s2.t">Automatización</h3>
-            <p data-i18n="pr.s2.d">Conectamos bancos, ERP y CFDI con reglas claras probadas con tus datos.</p>
-          </li>
-
-          <li class="step reveal" style="--d: 200ms">
-            <span class="step__num">03</span>
-            <h3 data-i18n="pr.s3.t">Operación</h3>
-            <p data-i18n="pr.s3.d">Tu equipo revisa solo excepciones y decide con información al día.</p>
-          </li>
-        </ol>
-
-        <div class="pillars reveal">
-          <p data-i18n="wy.1">Finanzas y código en un mismo equipo.</p>
-          <p data-i18n="wy.2">Prácticas de gran corporativo, sin su complejidad.</p>
-          <p data-i18n="wy.3">A la medida de empresas medianas.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <section class="section contact" id="contacto">
-      <div class="container contact__inner reveal">
-        <h2 class="h2 contact__title" data-i18n="ct.title">Automaticemos tu operación.</h2>
-        <p class="contact__lead" data-i18n="ct.lead">Cuéntanos qué proceso te quita más tiempo y te respondemos pronto.</p>
-        <div class="contact__actions">
-          <a class="btn btn--primary" href="mailto:contacto@trentosolutions.com">contacto@trentosolutions.com</a>
-          <button type="button" class="btn btn--secondary" id="copyEmail" data-email="contacto@trentosolutions.com" data-i18n="ct.copy">Copiar correo</button>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
     <div class="container footer__inner">
-      <span>© 2026 Trento Solutions S.A.S. · <span data-i18n="ft.city">Ciudad de México</span></span>
-      <a href="aviso-privacidad.html" data-i18n="ft.privacy">Aviso de Privacidad</a>
+      <div class="footer__brand">
+        <strong>Trento Solutions</strong>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <span class="footer__copy">© 2026 Trento Solutions S.A.S.</span>
+      </div>
+      <div class="footer__meta">
+        <span class="footer__disciplines" data-i18n="disciplines">Contabilidad · Finanzas · Fiscal · Auditoría Interna</span>
+        <a href="aviso-privacidad.html" class="footer__privacy" data-i18n="ft.privacy">Aviso de Privacidad</a>
+      </div>
     </div>
   </footer>
 </body>
