@@ -1,61 +1,141 @@
-// Spanish is the source language in index.html; only English strings live here.
+// Spanish is the source language in index.html (verbatim from the Trento identity deck);
+// English translations are kept here.
 const EN = {
+  disciplines: 'Accounting · Finance · Tax · Internal Audit',
+
+  'nav.approach': 'Approach',
   'nav.services': 'Services',
-  'nav.process': 'Process',
+  'nav.process': 'How we work',
   'nav.contact': 'Contact',
 
-  'hero.title': 'Your accounting,<br /><span class="muted">on autopilot.</span>',
-  'hero.lead': 'We automate reconciliations, month-end close, and financial reporting for mid-size companies.',
-  'hero.cta1': 'Get in touch',
-  'hero.cta2': 'See what we automate',
+  'hero.title': 'Your numbers, in order<br />and working for you.',
+  'hero.lead': 'We thoroughly review your accounting, finance, and tax areas, tell you what is breaking down, and solve it alongside you.',
 
-  'panel.label': 'Finance operations',
-  'panel.status': 'Automated',
-  'panel.r1.t': 'Banks & e-invoices',
-  'panel.r1.d': 'Reconciled automatically against purchase orders and bills',
-  'panel.r1.s': 'Done',
-  'panel.r2.t': 'ERP journal entries',
-  'panel.r2.d': 'Posted in Odoo or SAP without manual data entry',
-  'panel.r2.s': 'Connected',
-  'panel.r3.t': 'Close & dashboards',
-  'panel.r3.d': 'Clear exceptions and executive reports up to date',
-  'panel.r3.s': 'Live',
+  'p1.kicker': 'WE REVIEW',
+  'p1.title': 'Diagnostic audit',
+  'p1.desc': 'We analyze your financial statements, accounting records, internal controls, and tax obligations.',
+  'p2.kicker': 'WE PRIORITIZE',
+  'p2.title': 'Areas of opportunity',
+  'p2.desc': 'We show you which findings weigh the most in money and urgency.',
+  'p3.kicker': 'WE SOLVE',
+  'p3.title': 'Specialized solutions',
+  'p3.desc': 'We design the accounting, financial, or tax solution and implement it with you.',
 
-  'sv.kicker': 'Services',
-  'sv.title': 'Less manual work.<br /><span class="muted">More clarity.</span>',
-  'sv.c1.t': 'Python & RPA',
-  'sv.c1.d': 'We reconcile banks, e-invoices, and bills automatically to remove manual entry.',
-  'sv.c2.t': 'ERP integration',
-  'sv.c2.d': 'We connect Odoo or SAP with banks and external systems in one traceable flow.',
-  'sv.c3.t': 'Executive dashboards',
-  'sv.c3.d': 'Liquidity, spend, and margins updated in real time, without waiting for close.',
-  'sv.c4.t': 'Accounting close',
-  'sv.c4.d': 'Automated approvals and controls to close faster and with fewer errors.',
-  'sv.note': 'We also support FP&A, cash flow forecasting, and controllership.',
+  'cp.title': 'We don’t hand you a<br />report for a drawer.',
+  'cp.lead': 'An audit should help you make decisions: we get to the root cause and the solution.',
+  'cp.col1': 'TRADITIONAL AUDIT',
+  'cp.col2': 'WITH TRENTO',
+  'cp.r1.old': 'Rules whether you comply or not',
+  'cp.r1.new': 'We explain why it happens and how much it costs you',
+  'cp.r2.old': 'Reviews strictly against standards',
+  'cp.r2.new': 'We review with your margin, cash flow, and tax risk in mind',
+  'cp.r3.old': 'Delivers a lengthy report',
+  'cp.r3.new': 'We deliver a prioritized findings map',
+  'cp.r4.old': 'Points out the issue and leaves',
+  'cp.r4.new': 'We design the solution and implement it with you',
 
-  'pr.kicker': 'Process',
-  'pr.title': 'From chaos to control,<br /><span class="muted">in three steps.</span>',
-  'pr.s1.t': 'Diagnosis',
-  'pr.s1.d': 'We map your current workflows and locate where the most time is lost.',
-  'pr.s2.t': 'Automation',
-  'pr.s2.d': 'We connect banks, ERP, and e-invoices with clear rules tested on your real data.',
-  'pr.s3.t': 'Operation',
-  'pr.s3.d': 'Your team reviews only exceptions and decides with up-to-date numbers.',
+  'sv.title': 'Five services born<br />from what we<br />uncover.',
+  'sv.lead': 'We don’t sell a catalog. Every service addresses a concrete finding in your numbers.',
+  'sv.h1': 'SERVICE',
+  'sv.h2': 'WHAT WE REVIEW',
+  'sv.h3': 'WHAT WE IMPLEMENT',
+  'sv.h4': 'WHAT YOU GAIN',
 
-  'wy.1': 'Finance and engineering in one team.',
-  'wy.2': 'Enterprise practices, without the complexity.',
-  'wy.3': 'Built for mid-size companies.',
+  'sv.1.t': 'Diagnostic Internal Audit',
+  'sv.1.rev':
+    '<li>Reasonableness of your financial statements</li><li>Accounting and financial internal controls</li><li>Margin leaks across costs, expenses, and discounts</li><li>Unsupported entries or unexplained variances</li>',
+  'sv.1.imp':
+    '<li>Findings map ranked by impact and urgency</li><li>Key risk and control matrix</li><li>Phased improvement roadmap</li>',
+  'sv.1.gain': 'You know where to act first',
 
-  'ct.title': 'Let’s automate your operations.',
-  'ct.lead': 'Tell us which process takes up most of your time and we’ll get back to you soon.',
+  'sv.2.t': 'Accounting & Management Control',
+  'sv.2.rev':
+    '<li>Late or unreliable month-end closes</li><li>Unreconciled accounts</li><li>Inconsistent accounting criteria</li><li>Reports that don’t help you decide</li>',
+  'sv.2.imp':
+    '<li>Accounting structure and close calendar</li><li>Recurring reconciliations</li><li>Documented accounting policies</li><li>Monthly management reporting</li>',
+  'sv.2.gain': 'Reliable numbers on time',
+
+  'sv.3.t': 'Corporate Finance & Treasury',
+  'sv.3.rev':
+    '<li>Tight cash despite strong sales</li><li>Cash tied up in receivables and inventory</li><li>Budgets with no follow-through</li><li>Product lines or projects with unclear profitability</li>',
+  'sv.3.imp':
+    '<li>Projected cash flow</li><li>Working capital management</li><li>Budgeting and budget control</li><li>Profitability by business line or project</li><li>KPI dashboard</li>',
+  'sv.3.gain': 'More liquidity and data-driven decisions',
+
+  'sv.4.t': 'Tax & Risk Prevention',
+  'sv.4.rev':
+    '<li>Compliance gaps</li><li>Latent tax contingencies</li><li>Incomplete supporting documentation</li><li>Unoptimized tax burden</li>',
+  'sv.4.imp':
+    '<li>Preventive compliance review</li><li>Action plan for contingencies</li><li>Lawful tax planning</li><li>Document organization and safekeeping</li>',
+  'sv.4.gain': 'Lower risk of fines and surprises',
+
+  'sv.5.t': 'Solution Implementation',
+  'sv.5.rev':
+    '<li>Closes and reports assembled manually</li><li>No manuals or accounting policies</li><li>Financial knowledge dependent on a single person</li>',
+  'sv.5.imp':
+    '<li>Redesign of close, AR, AP, and treasury workflows</li><li>Accounting manuals and policies</li><li>Automation of reconciliations and reporting</li><li>Executive post-audit support</li>',
+  'sv.5.gain': 'A finance function that runs on its own',
+
+  'hw.title': 'How we work<br />with you.',
+  'hw.lead': 'We start with a focused scope, expand only when there is impact, and stay until your team can run it on its own.',
+
+  'hw.1.t': 'We start focused',
+  'hw.1.d': 'An audit with a clear scope and timeline from day one. No endless reviews: we finish with your findings ranked by <strong>financial impact and urgency.</strong>',
+  'hw.1.box': 'DELIVERABLE: FINDINGS MAP',
+  'hw.1.y': 'Impact in $ →',
+  'hw.1.x': 'Urgency →',
+  'hw.1.q1': 'Plan',
+  'hw.1.q2': 'Act now',
+  'hw.1.q3': 'Monitor',
+  'hw.1.q4': 'Resolve',
+
+  'hw.2.t': 'We propose by impact',
+  'hw.2.d': 'We only propose what the diagnostic justifies, and every service is tied to a benefit you can measure.',
+  'hw.2.box': 'WHAT WE AIM TO MOVE',
+  'hw.2.m1.k': '↓ Risk',
+  'hw.2.m1.t': 'Fewer fines',
+  'hw.2.m1.d': 'Contingencies addressed on time',
+  'hw.2.m2.k': '↑ Cash',
+  'hw.2.m2.t': 'More liquidity',
+  'hw.2.m2.d': 'Optimized working capital',
+  'hw.2.m3.k': 'Visibility',
+  'hw.2.m3.t': 'Better decisions',
+  'hw.2.m3.d': 'Reliable, timely information',
+  'hw.2.m4.k': 'Efficiency',
+  'hw.2.m4.t': 'Faster closes',
+  'hw.2.m4.d': 'Less rework and hidden costs',
+
+  'hw.3.t': 'We build it together',
+  'hw.3.d': 'We work in phases with agreed progress metrics and equip your team with everything needed to sustain the improvement.',
+  'hw.3.box': 'PHASED PLAN',
+  'hw.3.e1': 'Phase 1',
+  'hw.3.e2': 'Phase 2',
+  'hw.3.e3': 'Phase 3',
+  'hw.3.b1': 'Organize',
+  'hw.3.b2': 'Improve',
+  'hw.3.b3': 'Hand over',
+  'hw.3.foot': '<strong>We</strong> guide <span aria-hidden="true">→</span> <strong>Your team</strong> operates',
+
+  'hw.banner': 'Every finding comes with an owner, a deadline, and a metric.',
+
+  'ct.title': 'Let’s talk about<br />your numbers.',
+  'ct.lead': 'We start with a focused diagnostic. In the first phase you will know where your biggest risk, your biggest leak, and your biggest opportunity lie.',
+  'ct.kicker': 'WHAT YOU GET IN THE FIRST PHASE',
+  'ct.d1.t': 'Prioritized findings map',
+  'ct.d1.d': 'Accounting, financial, and tax',
+  'ct.d2.t': 'Estimated impact of each finding',
+  'ct.d2.d': 'In risk, liquidity, visibility, or efficiency',
+  'ct.d3.t': 'Solution roadmap',
+  'ct.d3.d': 'By phase, with owners and metrics',
+  'ct.btn': 'Schedule an initial conversation',
   'ct.copy': 'Copy email',
 
-  'ft.city': 'Mexico City',
   'ft.privacy': 'Privacy Notice (Spanish)',
 
   'aria.nav': 'Main navigation',
   'aria.menu': 'Open menu',
-  'aria.stage': 'Finance automation overview',
+  'aria.pillars': 'Three-step method',
+  'aria.matrix': 'Findings map by financial impact and urgency',
 };
 
 const META = {
@@ -64,8 +144,8 @@ const META = {
     description: document.querySelector('meta[name="description"]')?.content || '',
   },
   en: {
-    title: 'Trento Solutions — Finance & Accounting Automation',
-    description: 'We automate reconciliations, month-end close, ERP integration, and financial reporting for mid-size companies.',
+    title: 'Trento Solutions — Accounting, Finance, Tax & Internal Audit',
+    description: 'We thoroughly review your accounting, finance, and tax areas, tell you what is breaking down, and solve it alongside you.',
   },
 };
 
@@ -108,8 +188,8 @@ export function initI18n(onChange = () => {}) {
 
   buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.lang)));
 
-  const browserLang = navigator.language?.toLowerCase() || '';
-  const initial = stored() || (browserLang.startsWith('en') ? 'en' : 'es');
+  // Keep Spanish as the default so the PDF identity loads directly unless user explicitly toggled EN.
+  const initial = stored() === 'en' ? 'en' : 'es';
   if (initial !== 'es') apply(initial, false);
 
   return { current: () => document.documentElement.lang };
