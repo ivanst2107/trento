@@ -1,6 +1,6 @@
 # Trento Solutions — sitio web
 
-Sitio minimalista bilingüe (ES/EN), sin dependencias de runtime y construido con Vite para GitHub Pages.
+Sitio institucional bilingüe (ES/EN) de Trento Solutions (Contabilidad · Finanzas · Fiscal · Auditoría Interna), sin dependencias de runtime y construido con Vite para GitHub Pages.
 
 ## Editar textos
 

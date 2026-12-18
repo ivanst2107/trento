@@ -11,11 +11,11 @@ const nav = document.getElementById('nav');
 const burger = document.getElementById('burger');
 
 function updateNav() {
-  nav.classList.toggle('is-scrolled', window.scrollY > 12);
+  nav?.classList.toggle('is-scrolled', window.scrollY > 12);
 }
 
 function closeMenu() {
-  nav.classList.remove('is-open');
+  nav?.classList.remove('is-open');
   burger?.setAttribute('aria-expanded', 'false');
 }
 
@@ -44,66 +44,11 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
         }
       });
     },
-    { threshold: 0.14, rootMargin: '0px 0px -40px 0px' },
+    { threshold: 0.1, rootMargin: '0px 0px -32px 0px' },
   );
   revealNodes.forEach((el) => observer.observe(el));
 } else {
   revealNodes.forEach((el) => el.classList.add('is-visible'));
-}
-
-// ---- Subtle scroll-linked depth on hero panel ---------------------------------
-const stage = document.querySelector('[data-parallax]');
-if (stage && !reducedMotion) {
-  let ticking = false;
-  const syncParallax = () => {
-    ticking = false;
-    const rect = stage.getBoundingClientRect();
-    const vh = window.innerHeight || 1;
-    const progress = Math.max(-1, Math.min(1, (rect.top + rect.height * 0.5 - vh * 0.55) / vh));
-    const translateY = progress * 14;
-    const scale = 1 - Math.abs(progress) * 0.022;
-    stage.style.setProperty('--py', `${translateY.toFixed(2)}px`);
-    stage.style.setProperty('--ps', scale.toFixed(4));
-  };
-
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(syncParallax);
-      }
-    },
-    { passive: true },
-  );
-  syncParallax();
-}
-
-// ---- Calm cyclic highlight on hero flow ---------------------------------------
-const flowItems = [...document.querySelectorAll('#heroFlow .flow__item')];
-if (flowItems.length > 1 && !reducedMotion) {
-  let activeIndex = 0;
-  let paused = false;
-  const setFlowActive = (index) => {
-    activeIndex = index;
-    flowItems.forEach((item, i) => item.classList.toggle('is-active', i === index));
-  };
-
-  flowItems.forEach((item, i) => {
-    item.addEventListener('pointerenter', () => {
-      paused = true;
-      setFlowActive(i);
-    });
-    item.addEventListener('pointerleave', () => {
-      paused = false;
-    });
-  });
-
-  setInterval(() => {
-    if (!paused && !document.hidden) {
-      setFlowActive((activeIndex + 1) % flowItems.length);
-    }
-  }, 3200);
 }
 
 // ---- Copy contact email -------------------------------------------------------
